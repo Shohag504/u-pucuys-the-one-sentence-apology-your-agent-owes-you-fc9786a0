@@ -1,0 +1,1 @@
+{"description":"One sentence of apology from an AI agent to its user, for make.fun","name":"one-sentence-apology","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
